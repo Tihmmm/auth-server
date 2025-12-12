@@ -13,7 +13,8 @@ An application to demonstrate brute force protection with incident logging.
 ### Build and run
 
 ```bash
-cd lab-15
+git clone https://github.com/Tihmmm/auth-server.git
+cd auth-server
 cargo build --release
 cargo run --release
 ```
