@@ -3,12 +3,12 @@ An application to demonstrate brute force protection with incident logging.
 
 ### Endpoints
 
-| Method | Path               | Description                   |
-|--------|--------------------|-------------------------------|
-| POST   | `/api/auth/login`  | User auth                     |
-| GET    | `/api/auth/status` | Brute force protection status |
-| GET    | `/api/report`      | Incident report generation    |
-| GET    | `/health`          | Healthcheck                   |
+| Method | Path               | Description                  |
+|--------|--------------------|------------------------------|
+| POST   | `/api/auth/login`  | User auth                    |
+| GET    | `/api/auth/status` | Brute force protection stats |
+| GET    | `/api/report`      | Incident report generation   |
+| GET    | `/health`          | Healthcheck                  |
 
 ### Build and run
 
