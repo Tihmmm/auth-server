@@ -1,0 +1,19 @@
+[server]
+host = "127.0.0.1"
+port = 8080
+
+[auth]
+jwt_secret = "qwerty123"
+jwt_expiration_hours = 1
+
+[security]
+max_failed_attempts = 5
+lockout_duration_secs = 900
+attempt_window_secs = 300
+rate_limit_per_minute = 30
+
+[logging]
+security_log_path = "logs/security.log"
+
+# trace, debug, info, warn, error
+log_level = "info"
